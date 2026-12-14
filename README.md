@@ -62,6 +62,10 @@
 
 ### 📬 Contact
 
-<div align="center">
-[Portfolio](https://pallavisekar.netlify.app) · [LinkedIn](https://linkedin.com/in/pallavi-20/) · [Email](mailto:pallavika20@gmail.com)
-</div>
+<p align="center">
+  <a href="https://pallavisekar.netlify.app">Portfolio</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/pallavi-20/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:pallavika20@gmail.com">Email</a>
+</p>
