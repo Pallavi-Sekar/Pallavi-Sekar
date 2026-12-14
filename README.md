@@ -2,7 +2,7 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=2600&pause=900&color=5EEAD4&center=true&vCenter=true&width=800&height=40&lines=Full-Stack+Developer">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=2600&pause=900&color=5EEAD4&center=true&vCenter=true&width=800&height=40&lines=Senior+Software+Developer">
     <img width="100%" alt="Senior Software Developer" src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=2600&pause=900&color=0F766E&center=true&vCenter=true&width=800&height=40&lines=Senior+Software+Developer"/>
   </picture>
 </p>
