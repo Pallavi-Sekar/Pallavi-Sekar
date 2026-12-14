@@ -1,4 +1,4 @@
-<img width="100%" alt="Pallavi Sekar, Senior Software Engineer, Toronto" src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1220,45:115E59,100:14B8A6&height=128&section=header&text=Pallavi%20Sekar&fontSize=36&fontColor=ffffff&fontAlign=50&fontAlignY=36&desc=Senior%20Software%20Engineer%20%C2%B7%20Toronto&descAlign=50&descAlignY=68&descSize=16"/>
+<img width="100%" alt="Pallavi Sekar, Senior Software Engineer, Toronto" src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1220,45:115E59,100:14B8A6&height=128&section=header&text=Pallavi%20Sekar&fontSize=36&fontColor=ffffff&fontAlign=50&fontAlignY=36&desc=Toronto,+Ontario&descAlign=50&descAlignY=68&descSize=16"/>
 
 <p align="center">
   <picture>
