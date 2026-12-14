@@ -63,9 +63,5 @@
 ### 📬 Contact
 
 <div align="center">
-
-**Oracle Foundations Associate**
-
 [Portfolio](https://pallavisekar.netlify.app) · [LinkedIn](https://linkedin.com/in/pallavi-20/) · [Email](mailto:pallavika20@gmail.com)
-
 </div>
